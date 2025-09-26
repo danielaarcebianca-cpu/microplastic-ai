@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+requests
+qrcode[pil]    # sólo si vas a generar QR con Python
